@@ -23,14 +23,19 @@ export default function HeroBookScene() {
         <div className="book">
           <div className="book-pages" />
           <div className="book-cover">
-            <img
-              className="hero-book-cover"
-              src="/images/the-quiet-orchard-cover.png"
-              alt=""
-              width={1024}
-              height={1536}
-              draggable="false"
-            />
+            <picture>
+              <source srcSet="/images/the-quiet-orchard-cover.webp" type="image/webp" />
+              <img
+                className="hero-book-cover"
+                src="/images/the-quiet-orchard-cover.png"
+                alt=""
+                width={1024}
+                height={1536}
+                decoding="async"
+                fetchPriority="high"
+                draggable="false"
+              />
+            </picture>
           </div>
         </div>
       </div>
