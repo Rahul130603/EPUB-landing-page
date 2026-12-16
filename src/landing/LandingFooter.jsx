@@ -36,7 +36,6 @@ export default function LandingFooter({ onOpenApp, onStartConversion }) {
           <h4>Studio</h4>
           <button type="button" className="f-link" onClick={onOpenApp}>Open the Studio</button>
           <button type="button" className="f-link" onClick={onStartConversion}>Convert a document</button>
-          <a className="f-link" href="/api/android-app" download>Android app</a>
         </div>
 
         <div>

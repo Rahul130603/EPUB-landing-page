@@ -1,6 +1,7 @@
 import React from 'react';
 import Icon from './Icon';
 import Reveal from './Reveal';
+import { scrollToSection } from './scrollToSection';
 
 export default function CtaSection({ onOpenApp }) {
   return (
@@ -23,8 +24,15 @@ export default function CtaSection({ onOpenApp }) {
             Open the Studio
             <Icon name="lp-arrow" />
           </button>
-          <a className="btn btn-outline btn-lg" href="/api/android-app" download>
-            Get the Android app
+          <a
+            className="btn btn-outline btn-lg"
+            href="#editions"
+            onClick={(event) => {
+              event.preventDefault();
+              scrollToSection('editions');
+            }}
+          >
+            Explore the four editions
           </a>
         </div>
         <div className="cta-note">Windows · Android 8.0+ · Runs offline</div>
